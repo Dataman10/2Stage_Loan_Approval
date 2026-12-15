@@ -1,5 +1,5 @@
 numpy
-pandas 
+pandas
 matplotlib
 seaborn
 ipykernel
@@ -8,3 +8,4 @@ uvicorn
 joblib
 scikit-learn==1.9.1
 pydantic
+PyYAML==6.0.2
